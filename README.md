@@ -15,7 +15,7 @@
 
 <br>
 
-<a href="https://github.com/MehrzadArianMehr/Strata"><img src="assets/tiles/strata.png" width="100%" alt="Strata. Every change. Always a way back. Version history for creative projects."></a>
+<a href="https://github.com/MehrzadArianMehr/Strata"><img src="assets/tiles-2/strata.png" width="100%" alt="Strata. Every change. Always a way back. Version history for creative projects."></a>
 <p align="center">
   <a href="https://github.com/MehrzadArianMehr/Strata">Learn more ›</a>
   &nbsp;&nbsp;&nbsp;&nbsp;
@@ -24,7 +24,7 @@
 
 <br>
 
-<a href="https://github.com/MehrzadArianMehr/Flock"><img src="assets/tiles/flock.png" width="100%" alt="Flock. All your computers. One render."></a>
+<a href="https://github.com/MehrzadArianMehr/Flock"><img src="assets/tiles-2/flock.png" width="100%" alt="Flock. All your computers. One render."></a>
 <p align="center">
   <a href="https://github.com/MehrzadArianMehr/Flock">Learn more ›</a>
   &nbsp;&nbsp;&nbsp;&nbsp;
@@ -33,7 +33,7 @@
 
 <br>
 
-<a href="https://github.com/MehrzadArianMehr/Waypoint"><img src="assets/tiles/waypoint.png" width="100%" alt="Waypoint. One switch. The fastest road. Every VPN on your Mac in one place."></a>
+<a href="https://github.com/MehrzadArianMehr/Waypoint"><img src="assets/tiles-2/waypoint.png" width="100%" alt="Waypoint. One switch. The fastest road. Every VPN on your Mac in one place."></a>
 <p align="center">
   <a href="https://github.com/MehrzadArianMehr/Waypoint">Learn more ›</a>
   &nbsp;&nbsp;&nbsp;&nbsp;
@@ -42,7 +42,7 @@
 
 <br>
 
-<a href="https://github.com/MehrzadArianMehr/Ongoing"><img src="assets/tiles/ongoing.png" width="100%" alt="Ongoing. Close the lid. The render goes on."></a>
+<a href="https://github.com/MehrzadArianMehr/Ongoing"><img src="assets/tiles-2/ongoing.png" width="100%" alt="Ongoing. Close the lid. The render goes on."></a>
 <p align="center">
   <a href="https://github.com/MehrzadArianMehr/Ongoing">Learn more ›</a>
   &nbsp;&nbsp;&nbsp;&nbsp;
@@ -52,8 +52,8 @@
 <br>
 
 <p align="center">
-  <a href="https://github.com/MehrzadArianMehr/Comic_Downloader"><img src="assets/tiles/batcave.png" width="49%" alt="BatCave. Comics, ready to read."></a>
-  <a href="https://github.com/MehrzadArianMehr/Unlimited.Claude-AI.Chat"><img src="assets/tiles/unlimited.png" width="49%" alt="Unlimited Claude. Your own AI studio."></a>
+  <a href="https://github.com/MehrzadArianMehr/Comic_Downloader"><img src="assets/tiles-2/batcave.png" width="49%" alt="BatCave. Comics, ready to read."></a>
+  <a href="https://github.com/MehrzadArianMehr/Unlimited.Claude-AI.Chat"><img src="assets/tiles-2/unlimited.png" width="49%" alt="Unlimited Claude. Your own AI studio."></a>
 </p>
 
 <br>
