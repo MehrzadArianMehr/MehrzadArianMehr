@@ -1,5 +1,5 @@
 <a href="https://github.com/MehrzadArianMehr">
-  <img src="assets/banner.svg" width="100%" alt="Mehrzad ArianMehr. Griffin Studio. Tools for people who make things.">
+  <img src="assets/banner-silver.svg" width="100%" alt="Mehrzad ArianMehr. Griffin Studio. Tools for people who make things.">
 </a>
 
 <p align="center">
@@ -113,7 +113,7 @@ Keeps your Mac awake while creative apps and render workers run.</p>
     </td>
     <td align="center" width="340" valign="top">
       <br>
-      <a href="https://github.com/MehrzadArianMehr/Unlimited.Claude-AI.Chat"><img src="https://img.shields.io/badge/%E2%9C%A6-e8e8ed?style=flat-square" height="64" alt=""></a>
+      <a href="https://github.com/MehrzadArianMehr/Unlimited.Claude-AI.Chat"><img src="assets/unlimited-icon.svg" width="64" alt="Unlimited Claude icon"></a>
       <h3>Unlimited Claude</h3>
       A self-hosted AI chat with vision,<br>image and video generation.<br><br>
       <a href="https://github.com/MehrzadArianMehr/Unlimited.Claude-AI.Chat">Learn more ›</a>
