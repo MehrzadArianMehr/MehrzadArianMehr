@@ -12,7 +12,9 @@ SRC, OUT = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve()
 
 BASE_CSS = """
 * { margin: 0; padding: 0; box-sizing: border-box; }
+html { background: transparent; }
 html, body { width: %(w)dpx; height: %(h)dpx; overflow: hidden; }
+body { border-radius: %(radius)dpx; }
 body {
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
   -webkit-font-smoothing: antialiased; text-align: center;
@@ -73,7 +75,7 @@ TILES = [
 
 
 def page(t):
-    css = BASE_CSS % {**t, "shotw": t.get("shotw", 0), "shotbottom": t.get("shotbottom", 0)}
+    css = BASE_CSS % {**t, "radius": 30 if t["w"] > 800 else 24, "shotw": t.get("shotw", 0), "shotbottom": t.get("shotbottom", 0)}
     e = html.escape
     shot = (f'<img class="shot" src="{(SRC / t["shot"]).as_uri()}"><div class="fade"></div>'
             if t.get("shot") else "")
@@ -98,6 +100,7 @@ for t in TILES:
     png = OUT / f"{t['file']}.png"
     subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--no-first-run",
                     "--allow-file-access-from-files", "--force-device-scale-factor=2",
+                    "--default-background-color=00000000",
                     f"--window-size={t['w']},{t['h']}", "--virtual-time-budget=4000",
                     f"--screenshot={png}", src.as_uri()],
                    check=True, capture_output=True, timeout=90)
